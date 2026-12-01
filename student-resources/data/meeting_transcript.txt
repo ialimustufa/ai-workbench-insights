@@ -1,0 +1,74 @@
+[SYNTHETIC TRANSCRIPT FOR A WORKSHOP EXERCISE. MunchMitra is a fictional company. All people are fictional.]
+
+MunchMitra | Weekly Brand Review | Monday 30 Nov 2026, 10:00 AM | Google Meet
+Auto-transcript (unedited)
+
+Attendees: Priya Nair (Brand Manager), Arjun Mehta (Head of Sales), Neha Kulkarni (Finance), Rohan Das (Supply Chain), Kabir (Summer Intern)
+
+[00:00] Priya: Okay let's start, Rohan is joining late. Kabir, welcome, this is your first review, just listen in today. Actually no, you'll take notes and send the summary. Sorry, ha.
+
+[00:41] Priya: So headline. November looks great on topline. We're up versus June, festive did its job, Peri Peri is flying. Board deck is due next Friday so I want the story clear.
+
+[01:10] Neha: I'd be careful with "looks great". If you take out Peri Peri, the old range is down. I haven't done the exact number but it's not small.
+
+[01:22] Arjun: Classic Makhana is the problem. Distributors are telling me consumers noticed the pack change. Seventy grams at one forty nine, people are not stupid.
+
+[01:35] Priya: The 70 gram decision was a margin call, we all signed off. Let's not reopen it today. Or... okay, maybe we do need to reopen it. Neha, can you model what happens if we go back to 90 grams at, say, 169? Not today, by Thursday.
+
+[01:58] Neha: Thursday is tight but fine. I'll need last six months' COGS from Rohan.
+
+[02:05] Arjun: Also quick commerce. Blinkit and Zepto together are like 20 percent of our business now, we need dedicated people for them.
+
+[02:14] Neha: It's more than 20. My number says almost 30 percent of net revenue for November.
+
+[02:20] Arjun: That can't be right, maybe you're counting gross.
+
+[02:24] Priya: Guys, let's settle it with the data, not in this call. Kabir, can you check the sales file and confirm the quick commerce share? Today or tomorrow.
+
+[02:40] Kabir: Yes, will do.
+
+[03:02] Rohan: [joins] Sorry sorry, warehouse call. What did I miss?
+
+[03:06] Priya: Neha needs COGS for the pack size model. And the East situation, update please.
+
+[03:15] Rohan: East is recovering. New distributor in Kolkata started mid October, Bhubaneswar still not covered properly. I think by January we're back to normal. Maybe. Depends on the credit terms finance approves.
+
+[03:31] Neha: Send me the proposal, I haven't seen any credit terms request.
+
+[03:35] Rohan: I sent it last week na? Okay I'll resend. Today.
+
+[03:52] Priya: Next, reviews. Our rating on Amazon dropped. I saw a lot of complaints about zip lock also, not just quantity.
+
+[04:03] Rohan: Zip lock is a vendor issue, we've already changed vendor from January production. So that will fix itself.
+
+[04:12] Priya: Okay so I want a proper analysis of the reviews, what percentage is quantity, what is packaging, delivery, everything. Kabir, can you do that with AI or whatever, by Wednesday? I want it in the board deck.
+
+[04:25] Kabir: Sure. Should I use all platforms or only Amazon?
+
+[04:29] Priya: All. But flag anything weird, I heard there are fake reviews also.
+
+[04:45] Arjun: One more thing. E-commerce, we're spending like crazy on ads and the discounts are 25 percent. I'm not sure it's paying back.
+
+[04:56] Neha: It's not. Revenue per rupee of ad spend has basically halved since April. I've been saying this.
+
+[05:05] Priya: Then let's cap it. Arjun, no new ad budget increase in December until we review. Can you and Neha come back with a proposal on the e-com spend cap? End of next week is fine.
+
+[05:20] Arjun: Fine, but if we cut ads in December we lose the New Year sale.
+
+[05:26] Priya: Then include that trade-off in the proposal.
+
+[05:40] Priya: Last thing, Peri Peri. We're running out in some quick commerce dark stores, I got screenshots from friends saying out of stock.
+
+[05:49] Rohan: Production is maxed till mid December. I can add a shift if someone approves overtime.
+
+[05:55] Priya: How much?
+
+[05:57] Rohan: Roughly 4 lakhs a month extra.
+
+[06:01] Neha: If it's 4 lakhs and Peri Peri is doing what it's doing, that's a no-brainer. Approved from my side, but I need it in writing.
+
+[06:10] Priya: Okay, Rohan, email Neha the overtime request today. Decision: we add the shift.
+
+[06:20] Priya: Anything else? No? Okay. Kabir, summary with action items to everyone by end of day please. Thanks all.
+
+[06:26] [Meeting ended]

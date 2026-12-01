@@ -1,0 +1,7 @@
+# Public repo: only student resources are tracked.
+# Instructor material (answer keys, run-sheet, deck source, data generator) stays local.
+/*
+!/.gitignore
+!/README.md
+!/student-resources/
+.DS_Store

@@ -1,0 +1,705 @@
+month,region,channel,product,units_sold,gross_revenue_inr,discount_inr,net_revenue_inr,returns_units
+2026-04,North,General Trade,Classic Salted Makhana,5354,598310,17949,580361,27
+2026-04,North,General Trade,Millet Chips Masala,4775,354544,10636,343908,29
+2026-04,North,General Trade,Roasted Chana Chatpata,3205,189896,5697,184199,13
+2026-04,North,General Trade,Ragi Choco Cookies,2839,274673,8240,266433,15
+2026-04,North,Modern Trade,Classic Salted Makhana,3867,403328,24200,379128,40
+2026-04,North,Modern Trade,Millet Chips Masala,3267,226403,13584,212819,38
+2026-04,North,Modern Trade,Roasted Chana Chatpata,2312,127854,7671,120183,24
+2026-04,North,Modern Trade,Ragi Choco Cookies,1812,163624,9817,153807,19
+2026-04,North,E-commerce,Classic Salted Makhana,3922,467502,56100,411402,163
+2026-04,North,E-commerce,Millet Chips Masala,3476,275299,33036,242263,145
+2026-04,North,E-commerce,Roasted Chana Chatpata,2523,159454,19134,140320,98
+2026-04,North,E-commerce,Ragi Choco Cookies,1985,204852,24582,180270,59
+2026-04,North,Quick Commerce,Classic Salted Makhana,3362,390732,31259,359473,42
+2026-04,North,Quick Commerce,Millet Chips Masala,2801,216293,17303,198990,36
+2026-04,North,Quick Commerce,Roasted Chana Chatpata,1911,117756,9420,108336,14
+2026-04,North,Quick Commerce,Ragi Choco Cookies,1559,156867,12549,144318,16
+2026-04,North,D2C Website,Classic Salted Makhana,2006,298894,29889,269005,
+2026-04,North,D2C Website,Millet Chips Masala,1827,180873,18087,162786,
+2026-04,North,D2C Website,Roasted Chana Chatpata,1246,98434,9843,88591,
+2026-04,North,D2C Website,Ragi Choco Cookies,1055,136095,13610,122485,
+2026-04,South,General Trade,Classic Salted Makhana,5052,564561,16937,547624,24
+2026-04,South,General Trade,Millet Chips Masala,4380,325215,9756,315459,22
+2026-04,South,General Trade,Roasted Chana Chatpata,2919,172951,5189,167762,15
+2026-04,South,General Trade,Ragi Choco Cookies,2627,254162,7625,246537,14
+2026-04,South,Modern Trade,Classic Salted Makhana,3396,354203,21252,332951,42
+2026-04,South,Modern Trade,Millet Chips Masala,2806,194456,11667,182789,27
+2026-04,South,Modern Trade,Roasted Chana Chatpata,2144,118563,7114,111449,21
+2026-04,South,Modern Trade,Ragi Choco Cookies,1704,153871,9232,144639,12
+2026-04,South,E-commerce,Classic Salted Makhana,3616,431027,51723,379304,98
+2026-04,South,E-commerce,Millet Chips Masala,3007,238154,28578,209576,118
+2026-04,South,E-commerce,Roasted Chana Chatpata,2348,148394,17807,130587,63
+2026-04,South,E-commerce,Ragi Choco Cookies,1897,195770,23492,172278,65
+2026-04,South,Quick Commerce,Classic Salted Makhana,2884,335178,26814,308364,24
+2026-04,South,Quick Commerce,Millet Chips Masala,2570,198455,15876,182579,28
+2026-04,South,Quick Commerce,Roasted Chana Chatpata,1725,106295,8504,97791,17
+2026-04,South,Quick Commerce,Ragi Choco Cookies,1519,152842,12227,140615,20
+2026-04,South,D2C Website,Classic Salted Makhana,1880,280120,28012,252108,
+2026-04,South,D2C Website,Millet Chips Masala,1622,160578,16058,144520,
+2026-04,South,D2C Website,Roasted Chana Chatpata,1162,91798,9180,82618,
+2026-04,South,D2C Website,Ragi Choco Cookies,933,120357,12036,108321,
+2026-04,West,General Trade,Classic Salted Makhana,5818,650162,19505,630657,26
+2026-04,West,General Trade,Millet Chips Masala,4847,359890,10797,349093,17
+2026-04,West,General Trade,Roasted Chana Chatpata,3585,212411,6372,206039,19
+2026-04,West,General Trade,Ragi Choco Cookies,2918,282316,8469,273847,15
+2026-04,West,Modern Trade,Classic Salted Makhana,3905,407292,24438,382854,49
+2026-04,West,Modern Trade,Millet Chips Masala,3228,223700,13422,210278,32
+2026-04,West,Modern Trade,Roasted Chana Chatpata,2349,129900,7794,122106,28
+2026-04,West,Modern Trade,Ragi Choco Cookies,2027,183038,10982,172056,21
+2026-04,West,E-commerce,Classic Salted Makhana,4511,537711,64525,473186,189
+2026-04,West,E-commerce,Millet Chips Masala,3575,283140,33977,249163,156
+2026-04,West,E-commerce,Roasted Chana Chatpata,2456,155219,18626,136593,96
+2026-04,West,E-commerce,Ragi Choco Cookies,2224,229517,27542,201975,79
+2026-04,West,Quick Commerce,Classic Salted Makhana,3305,384107,30729,353378,42
+2026-04,West,Quick Commerce,Millet Chips Masala,2983,230347,18428,211919,36
+2026-04,West,Quick Commerce,Roasted Chana Chatpata,1989,122562,9805,112757,15
+2026-04,West,Quick Commerce,Ragi Choco Cookies,1615,162501,13000,149501,16
+2026-04,West,D2C Website,Classic Salted Makhana,2046,304854,30485,274369,
+2026-04,West,D2C Website,Millet Chips Masala,1808,178992,17899,161093,
+2026-04,West,D2C Website,Roasted Chana Chatpata,1215,95985,9598,86387,
+2026-04,West,D2C Website,Ragi Choco Cookies,1086,140094,14009,126085,
+2026-04,East,General Trade,Classic Salted Makhana,3634,406100,12183,393917,21
+2026-04,East,General Trade,Millet Chips Masala,3153,234110,7023,227087,17
+2026-04,East,General Trade,Roasted Chana Chatpata,2364,140067,4202,135865,15
+2026-04,East,General Trade,Ragi Choco Cookies,1951,188759,5663,183096,11
+2026-04,East,Modern Trade,Classic Salted Makhana,2444,254909,15295,239614,22
+2026-04,East,Modern Trade,Millet Chips Masala,2189,151698,9102,142596,25
+2026-04,East,Modern Trade,Roasted Chana Chatpata,1613,89199,5352,83847,16
+2026-04,East,Modern Trade,Ragi Choco Cookies,1309,118203,7092,111111,10
+2026-04,East,E-commerce,Classic Salted Makhana,2712,323270,38792,284478,100
+2026-04,East,E-commerce,Millet Chips Masala,2515,199188,23903,175285,108
+2026-04,East,E-commerce,Roasted Chana Chatpata,1684,106429,12771,93658,44
+2026-04,East,E-commerce,Ragi Choco Cookies,1431,147679,17721,129958,63
+2026-04,East,Quick Commerce,Classic Salted Makhana,2241,260449,20836,239613,28
+2026-04,East,Quick Commerce,Millet Chips Masala,1799,138919,11114,127805,17
+2026-04,East,Quick Commerce,Roasted Chana Chatpata,1349,83125,6650,76475,14
+2026-04,East,Quick Commerce,Ragi Choco Cookies,1044,105047,8404,96643,7
+2026-04,East,D2C Website,Classic Salted Makhana,1336,199064,19906,179158,
+2026-04,East,D2C Website,Millet Chips Masala,1128,111672,11167,100505,
+2026-04,East,D2C Website,Roasted Chana Chatpata,827,65333,6533,58800,
+2026-04,East,D2C Website,Ragi Choco Cookies,661,85269,8527,76742,
+2026-05,North,General Trade,Classic Salted Makhana,5412,604791,18144,586647,24
+2026-05,North,General Trade,Millet Chips Masala,4599,341476,10244,331232,18
+2026-05,North,General Trade,Roasted Chana Chatpata,3494,207020,6211,200809,18
+2026-05,North,General Trade,Ragi Choco Cookies,2864,277092,8313,268779,11
+2026-05,North,Modern Trade,Classic Salted Makhana,3711,387057,23223,363834,36
+2026-05,North,Modern Trade,Millet Chips Masala,3085,213790,12827,200963,33
+2026-05,North,Modern Trade,Roasted Chana Chatpata,2269,125476,7529,117947,17
+2026-05,North,Modern Trade,Ragi Choco Cookies,1829,165159,9910,155249,15
+2026-05,North,E-commerce,Classic Salted Makhana,4365,520308,62437,457871,111
+2026-05,North,E-commerce,Millet Chips Masala,3551,281239,33749,247490,150
+2026-05,North,E-commerce,Roasted Chana Chatpata,2479,156673,18801,137872,100
+2026-05,North,E-commerce,Ragi Choco Cookies,2000,206400,24768,181632,79
+2026-05,North,Quick Commerce,Classic Salted Makhana,3606,419089,33527,385562,28
+2026-05,North,Quick Commerce,Millet Chips Masala,2942,227181,18174,209007,34
+2026-05,North,Quick Commerce,Roasted Chana Chatpata,2074,127800,10224,117576,26
+2026-05,North,Quick Commerce,Ragi Choco Cookies,1654,166425,13314,153111,20
+2026-05,North,D2C Website,Classic Salted Makhana,2070,308430,30843,277587,
+2026-05,North,D2C Website,Millet Chips Masala,1765,174735,17474,157261,
+2026-05,North,D2C Website,Roasted Chana Chatpata,1229,97091,9709,87382,
+2026-05,North,D2C Website,Ragi Choco Cookies,1019,131451,13145,118306,
+2026-05,South,General Trade,Classic Salted Makhana,5192,580206,17406,562800,25
+2026-05,South,General Trade,Millet Chips Masala,4253,315785,9474,306311,19
+2026-05,South,General Trade,Roasted Chana Chatpata,3008,178224,5347,172877,12
+2026-05,South,General Trade,Ragi Choco Cookies,2601,251647,7549,244098,15
+2026-05,South,Modern Trade,Classic Salted Makhana,3494,364424,21865,342559,42
+2026-05,South,Modern Trade,Millet Chips Masala,2769,191892,11514,180378,35
+2026-05,South,Modern Trade,Roasted Chana Chatpata,2111,116738,7004,109734,23
+2026-05,South,Modern Trade,Ragi Choco Cookies,1664,150259,9016,141243,19
+2026-05,South,E-commerce,Classic Salted Makhana,3936,469171,56301,412870,152
+2026-05,South,E-commerce,Millet Chips Masala,3388,268330,32200,236130,108
+2026-05,South,E-commerce,Roasted Chana Chatpata,2173,137334,16480,120854,79
+2026-05,South,E-commerce,Ragi Choco Cookies,1905,196596,23592,173004,68
+2026-05,South,Quick Commerce,Classic Salted Makhana,2989,347382,27791,319591,34
+2026-05,South,Quick Commerce,Millet Chips Masala,2683,207181,16574,190607,28
+2026-05,South,Quick Commerce,Roasted Chana Chatpata,1817,111964,8957,103007,16
+2026-05,South,Quick Commerce,Ragi Choco Cookies,1524,153345,12268,141077,16
+2026-05,South,D2C Website,Classic Salted Makhana,1816,270584,27058,243526,
+2026-05,South,D2C Website,Millet Chips Masala,1710,169290,16929,152361,
+2026-05,South,D2C Website,Roasted Chana Chatpata,1170,92430,9243,83187,
+2026-05,South,D2C Website,Ragi Choco Cookies,979,126291,12629,113662,
+2026-05,West,General Trade,Classic Salted Makhana,5867,655637,19669,635968,29
+2026-05,West,General Trade,Millet Chips Masala,4779,354841,10645,344196,29
+2026-05,West,General Trade,Roasted Chana Chatpata,3379,200206,6006,194200,15
+2026-05,West,General Trade,Ragi Choco Cookies,2806,271480,8144,263336,10
+2026-05,West,Modern Trade,Classic Salted Makhana,3830,399469,23968,375501,47
+2026-05,West,Modern Trade,Millet Chips Masala,3400,235620,14137,221483,32
+2026-05,West,Modern Trade,Roasted Chana Chatpata,2187,120941,7256,113685,17
+2026-05,West,Modern Trade,Ragi Choco Cookies,1825,164798,9888,154910,14
+2026-05,West,E-commerce,Classic Salted Makhana,4441,529367,63524,465843,163
+2026-05,West,E-commerce,Millet Chips Masala,3886,307771,36933,270838,124
+2026-05,West,E-commerce,Roasted Chana Chatpata,2694,170261,20431,149830,100
+2026-05,West,E-commerce,Ragi Choco Cookies,2212,228278,27393,200885,83
+2026-05,West,Quick Commerce,Classic Salted Makhana,3790,440474,35238,405236,34
+2026-05,West,Quick Commerce,Millet Chips Masala,2961,228648,18292,210356,29
+2026-05,West,Quick Commerce,Roasted Chana Chatpata,2288,140987,11279,129708,28
+2026-05,West,Quick Commerce,Ragi Choco Cookies,1843,185443,14835,170608,22
+2026-05,West,D2C Website,Classic Salted Makhana,2241,333909,33391,300518,
+2026-05,West,D2C Website,Millet Chips Masala,1840,182160,18216,163944,
+2026-05,West,D2C Website,Roasted Chana Chatpata,1293,102147,10215,91932,
+2026-05,West,D2C Website,Ragi Choco Cookies,1088,140352,14035,126317,
+2026-05,East,General Trade,Classic Salted Makhana,3856,430908,12927,417981,17
+2026-05,East,General Trade,Millet Chips Masala,3379,250891,7527,243364,20
+2026-05,East,General Trade,Roasted Chana Chatpata,2158,127862,3836,124026,13
+2026-05,East,General Trade,Ragi Choco Cookies,1843,178310,5349,172961,11
+2026-05,East,Modern Trade,Classic Salted Makhana,2537,264609,15877,248732,23
+2026-05,East,Modern Trade,Millet Chips Masala,2161,149757,8985,140772,24
+2026-05,East,Modern Trade,Roasted Chana Chatpata,1444,79853,4791,75062,15
+2026-05,East,Modern Trade,Ragi Choco Cookies,1204,108721,6523,102198,9
+2026-05,East,E-commerce,Classic Salted Makhana,2783,331734,39808,291926,106
+2026-05,East,E-commerce,Millet Chips Masala,2453,194278,23313,170965,62
+2026-05,East,E-commerce,Roasted Chana Chatpata,1716,108451,13014,95437,55
+2026-05,East,E-commerce,Ragi Choco Cookies,1397,144170,17300,126870,41
+2026-05,East,Quick Commerce,Classic Salted Makhana,2329,270676,21654,249022,19
+2026-05,East,Quick Commerce,Millet Chips Masala,1909,147413,11793,135620,20
+2026-05,East,Quick Commerce,Roasted Chana Chatpata,1438,88610,7089,81521,18
+2026-05,East,Quick Commerce,Ragi Choco Cookies,1202,120945,9676,111269,11
+2026-05,East,D2C Website,Classic Salted Makhana,1388,206812,20681,186131,
+2026-05,East,D2C Website,Millet Chips Masala,1146,113454,11345,102109,
+2026-05,East,D2C Website,Roasted Chana Chatpata,856,67624,6762,60862,
+2026-05,East,D2C Website,Ragi Choco Cookies,699,90171,9017,81154,
+2026-06,North,General Trade,Classic Salted Makhana,5504,615072,18452,596620,33
+2026-06,North,General Trade,Millet Chips Masala,4656,345708,10371,335337,25
+2026-06,North,General Trade,Roasted Chana Chatpata,3447,204235,6127,198108,17
+2026-06,North,General Trade,Ragi Choco Cookies,2645,255904,7677,248227,14
+2026-06,North,Modern Trade,Classic Salted Makhana,3778,394045,23643,370402,34
+2026-06,North,Modern Trade,Millet Chips Masala,3175,220028,13202,206826,22
+2026-06,North,Modern Trade,Roasted Chana Chatpata,2326,128628,7718,120910,23
+2026-06,North,Modern Trade,Ragi Choco Cookies,1936,174821,10489,164332,21
+2026-06,North,E-commerce,Classic Salted Makhana,4379,521977,73077,448900,193
+2026-06,North,E-commerce,Millet Chips Masala,3741,296287,41480,254807,123
+2026-06,North,E-commerce,Roasted Chana Chatpata,2662,168238,23553,144685,118
+2026-06,North,E-commerce,Ragi Choco Cookies,2031,209599,29344,180255,85
+2026-06,North,Quick Commerce,Classic Salted Makhana,3672,426760,34141,392619,30
+2026-06,North,Quick Commerce,Millet Chips Masala,3127,241467,19317,222150,34
+2026-06,North,Quick Commerce,Roasted Chana Chatpata,2259,139200,11136,128064,22
+2026-06,North,Quick Commerce,Ragi Choco Cookies,1936,194800,15584,179216,20
+2026-06,North,D2C Website,Classic Salted Makhana,2060,306940,30694,276246,44
+2026-06,North,D2C Website,Millet Chips Masala,1744,172656,17266,155390,43
+2026-06,North,D2C Website,Roasted Chana Chatpata,1353,106887,10689,96198,32
+2026-06,North,D2C Website,Ragi Choco Cookies,1113,143577,14358,129219,25
+2026-06,South,General Trade,Classic Salted Makhana,5124,572607,17178,555429,28
+2026-06,South,General Trade,Millet Chips Masala,3996,296703,8901,287802,18
+2026-06,South,General Trade,Roasted Chana Chatpata,3051,180772,5423,175349,12
+2026-06,South,General Trade,Ragi Choco Cookies,2545,246229,7387,238842,17
+2026-06,South,Modern Trade,Classic Salted Makhana,3140,327502,19650,307852,26
+2026-06,South,Modern Trade,Millet Chips Masala,2951,204504,12270,192234,31
+2026-06,South,Modern Trade,Roasted Chana Chatpata,2017,111540,6692,104848,26
+2026-06,South,Modern Trade,Ragi Choco Cookies,1642,148273,8896,139377,21
+2026-06,South,E-commerce,Classic Salted Makhana,3823,455702,63798,391904,145
+2026-06,South,E-commerce,Millet Chips Masala,3110,246312,34484,211828,109
+2026-06,South,E-commerce,Roasted Chana Chatpata,2175,137460,19244,118216,87
+2026-06,South,E-commerce,Ragi Choco Cookies,1869,192881,27003,165878,56
+2026-06,South,Quick Commerce,Classic Salted Makhana,3215,373647,29892,343755,34
+2026-06,South,Quick Commerce,Millet Chips Masala,2992,231042,18483,212559,24
+2026-06,South,Quick Commerce,Roasted Chana Chatpata,1991,122685,9815,112870,20
+2026-06,South,Quick Commerce,Ragi Choco Cookies,1672,168237,13459,154778,21
+2026-06,South,D2C Website,Classic Salted Makhana,1873,279077,27908,251169,43
+2026-06,South,D2C Website,Millet Chips Masala,1556,154044,15404,138640,33
+2026-06,South,D2C Website,Roasted Chana Chatpata,1165,92035,9204,82831,22
+2026-06,South,D2C Website,Ragi Choco Cookies,1009,130161,13016,117145,25
+2026-06,West,General Trade,Classic Salted Makhana,6017,672400,20172,652228,39
+2026-06,West,General Trade,Millet Chips Masala,4646,344966,10349,334617,23
+2026-06,West,General Trade,Roasted Chana Chatpata,3283,194518,5836,188682,17
+2026-06,West,General Trade,Ragi Choco Cookies,2730,264128,7924,256204,17
+2026-06,West,Modern Trade,Classic Salted Makhana,3839,400408,24024,376384,47
+2026-06,West,Modern Trade,Millet Chips Masala,3313,229591,13775,215816,23
+2026-06,West,Modern Trade,Roasted Chana Chatpata,2265,125254,7515,117739,21
+2026-06,West,Modern Trade,Ragi Choco Cookies,1851,167145,10029,157116,15
+2026-06,West,E-commerce,Classic Salted Makhana,4445,529844,74178,455666,121
+2026-06,West,E-commerce,Millet Chips Masala,3946,312523,43753,268770,137
+2026-06,West,E-commerce,Roasted Chana Chatpata,2751,173863,24341,149522,109
+2026-06,West,E-commerce,Ragi Choco Cookies,2162,223118,31237,191881,81
+2026-06,West,Quick Commerce,Classic Salted Makhana,3982,462788,37023,425765,36
+2026-06,West,Quick Commerce,Millet Chips Masala,3489,269421,21554,247867,27
+2026-06,West,Quick Commerce,Roasted Chana Chatpata,2353,144992,11599,133393,28
+2026-06,West,Quick Commerce,Ragi Choco Cookies,1999,201139,16091,185048,19
+2026-06,West,D2C Website,Classic Salted Makhana,2260,336740,33674,303066,34
+2026-06,West,D2C Website,Millet Chips Masala,1965,194535,19454,175081,30
+2026-06,West,D2C Website,Roasted Chana Chatpata,1342,106018,10602,95416,24
+2026-06,West,D2C Website,Ragi Choco Cookies,1153,148737,14874,133863,19
+2026-06,East,General Trade,Classic Salted Makhana,3633,405988,12180,393808,18
+2026-06,East,General Trade,Millet Chips Masala,3091,229507,6885,222622,19
+2026-06,East,General Trade,Roasted Chana Chatpata,2286,135446,4063,131383,14
+2026-06,East,General Trade,Ragi Choco Cookies,1834,177440,5323,172117,7
+2026-06,East,Modern Trade,Classic Salted Makhana,2591,270241,16214,254027,22
+2026-06,East,Modern Trade,Millet Chips Masala,2173,150589,9035,141554,20
+2026-06,East,Modern Trade,Roasted Chana Chatpata,1551,85770,5146,80624,15
+2026-06,East,Modern Trade,Ragi Choco Cookies,1295,116938,7016,109922,12
+2026-06,East,E-commerce,Classic Salted Makhana,2743,326966,45775,281191,110
+2026-06,East,E-commerce,Millet Chips Masala,2478,196258,27476,168782,67
+2026-06,East,E-commerce,Roasted Chana Chatpata,1669,105481,14767,90714,70
+2026-06,East,E-commerce,Ragi Choco Cookies,1400,144480,20227,124253,59
+2026-06,East,Quick Commerce,Classic Salted Makhana,2535,294618,23569,271049,20
+2026-06,East,Quick Commerce,Millet Chips Masala,2202,170038,13603,156435,19
+2026-06,East,Quick Commerce,Roasted Chana Chatpata,1618,99701,7976,91725,17
+2026-06,East,Quick Commerce,Ragi Choco Cookies,1218,122555,9804,112751,11
+2026-06,East,D2C Website,Classic Salted Makhana,1452,216348,21635,194713,27
+2026-06,East,D2C Website,Millet Chips Masala,1169,115731,11573,104158,26
+2026-06,East,D2C Website,Roasted Chana Chatpata,894,70626,7063,63563,16
+2026-06,East,D2C Website,Ragi Choco Cookies,745,96105,9610,86495,19
+2026-06,West,E-commerce,Classic Salted Makhana,4445,529844,74178,455666,121
+2026-06,West,E-commerce,Millet Chips Masala,3946,312523,43753,268770,137
+2026-06,West,E-commerce,Roasted Chana Chatpata,2751,173863,24341,149522,109
+2026-06,West,E-commerce,Ragi Choco Cookies,2162,223118,31237,191881,81
+2026-07,North,General Trade,Classic Salted Makhana,5062,565678,16970,548708,31
+2026-07,North,General Trade,Millet Chips Masala,4324,321057,9632,311425,24
+2026-07,North,General Trade,Roasted Chana Chatpata,3235,191674,5750,185924,13
+2026-07,North,General Trade,Ragi Choco Cookies,2633,254743,7642,247101,12
+2026-07,North,Modern Trade,Classic Salted Makhana,3432,357958,21477,336481,39
+2026-07,North,Modern Trade,Millet Chips Masala,2613,181081,10865,170216,27
+2026-07,North,Modern Trade,Roasted Chana Chatpata,2113,116849,7011,109838,19
+2026-07,North,Modern Trade,Ragi Choco Cookies,1846,166694,10002,156692,18
+2026-07,North,E-commerce,Classic Salted Makhana,3942,469886,75182,394704,136
+2026-07,North,E-commerce,Millet Chips Masala,3394,268805,43009,225796,107
+2026-07,North,E-commerce,Roasted Chana Chatpata,2402,151806,24289,127517,70
+2026-07,North,E-commerce,Ragi Choco Cookies,2023,208774,33404,175370,86
+2026-07,North,Quick Commerce,Classic Salted Makhana,3553,412930,37164,375766,25
+2026-07,North,Quick Commerce,Millet Chips Masala,2998,231506,20836,210670,29
+2026-07,North,Quick Commerce,Roasted Chana Chatpata,2371,146101,13149,132952,26
+2026-07,North,Quick Commerce,Ragi Choco Cookies,1928,193995,17460,176535,22
+2026-07,North,D2C Website,Classic Salted Makhana,1974,294126,29413,264713,28
+2026-07,North,D2C Website,Millet Chips Masala,1589,157311,15731,141580,29
+2026-07,North,D2C Website,Roasted Chana Chatpata,1266,100014,10001,90013,25
+2026-07,North,D2C Website,Ragi Choco Cookies,1105,142545,14254,128291,18
+2026-07,South,General Trade,Classic Salted Makhana,4286,478960,14369,464591,22
+2026-07,South,General Trade,Millet Chips Masala,3823,283858,8516,275342,21
+2026-07,South,General Trade,Roasted Chana Chatpata,2945,174491,5235,169256,11
+2026-07,South,General Trade,Ragi Choco Cookies,2370,229298,6879,222419,11
+2026-07,South,Modern Trade,Classic Salted Makhana,2857,297985,17879,280106,33
+2026-07,South,Modern Trade,Millet Chips Masala,2672,185170,11110,174060,35
+2026-07,South,Modern Trade,Roasted Chana Chatpata,2077,114858,6891,107967,23
+2026-07,South,Modern Trade,Ragi Choco Cookies,1618,146105,8766,137339,15
+2026-07,South,E-commerce,Classic Salted Makhana,3512,418630,66981,351649,105
+2026-07,South,E-commerce,Millet Chips Masala,3083,244174,39068,205106,130
+2026-07,South,E-commerce,Roasted Chana Chatpata,2183,137966,22075,115891,76
+2026-07,South,E-commerce,Ragi Choco Cookies,1816,187411,29986,157425,75
+2026-07,South,Quick Commerce,Classic Salted Makhana,3224,374693,33722,340971,37
+2026-07,South,Quick Commerce,Millet Chips Masala,2722,210193,18917,191276,24
+2026-07,South,Quick Commerce,Roasted Chana Chatpata,2306,142096,12789,129307,22
+2026-07,South,Quick Commerce,Ragi Choco Cookies,1783,179405,16146,163259,13
+2026-07,South,D2C Website,Classic Salted Makhana,1767,263283,26328,236955,26
+2026-07,South,D2C Website,Millet Chips Masala,1559,154341,15434,138907,34
+2026-07,South,D2C Website,Roasted Chana Chatpata,1217,96143,9614,86529,28
+2026-07,South,D2C Website,Ragi Choco Cookies,968,124872,12487,112385,19
+2026-07,West,General Trade,Classic Salted Makhana,4797,536065,16082,519983,24
+2026-07,West,General Trade,Millet Chips Masala,4299,319201,9576,309625,19
+2026-07,West,General Trade,Roasted Chana Chatpata,3290,194932,5848,189084,15
+2026-07,West,General Trade,Ragi Choco Cookies,2695,260741,7822,252919,17
+2026-07,West,Modern Trade,Classic Salted Makhana,3563,371621,22297,349324,29
+2026-07,West,Modern Trade,Millet Chips Masala,2818,195287,11717,183570,36
+2026-07,West,Modern Trade,Roasted Chana Chatpata,2378,131503,7890,123613,24
+2026-07,West,Modern Trade,Ragi Choco Cookies,1870,168861,10132,158729,14
+2026-07,West,E-commerce,Classic Salted Makhana,4041,481687,77070,404617,117
+2026-07,West,E-commerce,Millet Chips Masala,3375,267300,42768,224532,98
+2026-07,West,E-commerce,Roasted Chana Chatpata,2661,168175,26908,141267,95
+2026-07,West,E-commerce,Ragi Choco Cookies,2219,229001,36640,192361,91
+2026-07,West,Quick Commerce,Classic Salted Makhana,3715,431757,38858,392899,45
+2026-07,West,Quick Commerce,Millet Chips Masala,3243,250424,22538,227886,34
+2026-07,West,Quick Commerce,Roasted Chana Chatpata,2651,163355,14702,148653,24
+2026-07,West,Quick Commerce,Ragi Choco Cookies,2249,226294,20366,205928,21
+2026-07,West,D2C Website,Classic Salted Makhana,2082,310218,31022,279196,43
+2026-07,West,D2C Website,Millet Chips Masala,1673,165627,16563,149064,34
+2026-07,West,D2C Website,Roasted Chana Chatpata,1448,114392,11439,102953,33
+2026-07,West,D2C Website,Ragi Choco Cookies,1091,140739,14074,126665,26
+2026-07,East,General Trade,Classic Salted Makhana,3352,374586,11238,363348,12
+2026-07,East,General Trade,Millet Chips Masala,2852,211761,6353,205408,10
+2026-07,East,General Trade,Roasted Chana Chatpata,2269,134438,4033,130405,14
+2026-07,East,General Trade,Ragi Choco Cookies,1757,169990,5100,164890,8
+2026-07,East,Modern Trade,Classic Salted Makhana,2238,233423,14005,219418,20
+2026-07,East,Modern Trade,Millet Chips Masala,1883,130492,7830,122662,15
+2026-07,East,Modern Trade,Roasted Chana Chatpata,1405,77696,4662,73034,11
+2026-07,East,Modern Trade,Ragi Choco Cookies,1186,107096,6426,100670,13
+2026-07,East,E-commerce,Classic Salted Makhana,2598,309682,49549,260133,93
+2026-07,East,E-commerce,Millet Chips Masala,2086,165211,26434,138777,61
+2026-07,East,E-commerce,Roasted Chana Chatpata,1706,107819,17251,90568,61
+2026-07,East,E-commerce,Ragi Choco Cookies,1439,148505,23761,124744,58
+2026-07,East,Quick Commerce,Classic Salted Makhana,2389,277650,24988,252662,21
+2026-07,East,Quick Commerce,Millet Chips Masala,2173,167799,15102,152697,16
+2026-07,East,Quick Commerce,Roasted Chana Chatpata,1563,96312,8668,87644,12
+2026-07,East,Quick Commerce,Ragi Choco Cookies,1399,140767,12669,128098,16
+2026-07,East,D2C Website,Classic Salted Makhana,1390,207110,20711,186399,24
+2026-07,East,D2C Website,Millet Chips Masala,1174,116226,11623,104603,19
+2026-07,East,D2C Website,Roasted Chana Chatpata,860,67940,6794,61146,20
+2026-07,East,D2C Website,Ragi Choco Cookies,737,95073,9507,85566,14
+2026-08,North,General Trade,Classic Salted Makhana,4503,503210,15096,488114,18
+2026-08,North,General Trade,Millet Chips Masala,3559,264256,7928,256328,23
+2026-08,North,General Trade,Roasted Chana Chatpata,3059,181246,5437,175809,12
+2026-08,North,General Trade,Ragi Choco Cookies,2796,270513,8115,262398,13
+2026-08,North,Modern Trade,Classic Salted Makhana,2919,304452,18267,286185,35
+2026-08,North,Modern Trade,Millet Chips Masala,2566,177824,10669,167155,33
+2026-08,North,Modern Trade,Roasted Chana Chatpata,2189,121052,7263,113789,21
+2026-08,North,Modern Trade,Ragi Choco Cookies,1893,170938,10256,160682,20
+2026-08,North,Ecommerce,Classic Salted Makhana,3338,397890,71620,326270,145
+2026-08,North,Ecommerce,Millet Chips Masala,3069,243065,43752,199313,83
+2026-08,North,Ecommerce,Roasted Chana Chatpata,2439,154145,27746,126399,96
+2026-08,North,Ecommerce,Ragi Choco Cookies,2172,224150,40347,183803,60
+2026-08,North,Quick Commerce,Classic Salted Makhana,3470,403283,36295,366988,38
+2026-08,North,Quick Commerce,Millet Chips Masala,2956,228262,20544,207718,38
+2026-08,North,Quick Commerce,Roasted Chana Chatpata,2797,172351,15512,156839,20
+2026-08,North,Quick Commerce,Ragi Choco Cookies,2327,234143,21073,213070,25
+2026-08,North,D2C Website,Classic Salted Makhana,1916,285484,28548,256936,45
+2026-08,North,D2C Website,Millet Chips Masala,1512,149688,14969,134719,28
+2026-08,North,D2C Website,Roasted Chana Chatpata,1257,99303,9930,89373,25
+2026-08,North,D2C Website,Ragi Choco Cookies,1165,150285,15028,135257,28
+2026-08,South,General Trade,Classic Salted Makhana,3931,439289,13179,426110,15
+2026-08,South,General Trade,Millet Chips Masala,3464,257202,7716,249486,18
+2026-08,South,General Trade,Roasted Chana Chatpata,3043,180298,5409,174889,15
+2026-08,South,General Trade,Ragi Choco Cookies,2432,235296,7059,228237,13
+2026-08,South,Modern Trade,Classic Salted Makhana,2817,293813,17629,276184,31
+2026-08,South,Modern Trade,Millet Chips Masala,2229,154470,9268,145202,19
+2026-08,South,Modern Trade,Roasted Chana Chatpata,2002,110711,6643,104068,20
+2026-08,South,Modern Trade,Ragi Choco Cookies,1603,144751,8685,136066,19
+2026-08,South,Ecommerce,Classic Salted Makhana,3201,381559,68681,312878,114
+2026-08,South,Ecommerce,Millet Chips Masala,2582,204494,36809,167685,78
+2026-08,South,Ecommerce,Roasted Chana Chatpata,2205,139356,25084,114272,81
+2026-08,South,Ecommerce,Ragi Choco Cookies,1846,190507,34291,156216,81
+2026-08,South,Quick Commerce,Classic Salted Makhana,3310,384688,34622,350066,31
+2026-08,South,Quick Commerce,Millet Chips Masala,2840,219305,19737,199568,30
+2026-08,South,Quick Commerce,Roasted Chana Chatpata,2391,147333,13260,134073,24
+2026-08,South,Quick Commerce,Ragi Choco Cookies,1888,189971,17097,172874,23
+2026-08,South,D2C Website,Classic Salted Makhana,1587,236463,23646,212817,24
+2026-08,South,D2C Website,Millet Chips Masala,1342,132858,13286,119572,27
+2026-08,South,D2C Website,Roasted Chana Chatpata,1179,93141,9314,83827,30
+2026-08,South,D2C Website,Ragi Choco Cookies,1042,134418,13442,120976,15
+2026-08,West,General Trade,Classic Salted Makhana,4583,512150,15364,496786,18
+2026-08,West,General Trade,Millet Chips Masala,4062,301604,9048,292556,25
+2026-08,West,General Trade,Roasted Chana Chatpata,3399,201391,6042,195349,15
+2026-08,West,General Trade,Ragi Choco Cookies,2751,266159,7985,258174,12
+2026-08,West,Modern Trade,Classic Salted Makhana,3226,336472,20188,316284,36
+2026-08,West,Modern Trade,Millet Chips Masala,2586,179210,10753,168457,26
+2026-08,West,Modern Trade,Roasted Chana Chatpata,2348,129844,7791,122053,22
+2026-08,West,Modern Trade,Ragi Choco Cookies,1875,169312,10159,159153,20
+2026-08,West,Ecommerce,Classic Salted Makhana,3643,434246,78164,356082,148
+2026-08,West,Ecommerce,Millet Chips Masala,3153,249718,44949,204769,116
+2026-08,West,Ecommerce,Roasted Chana Chatpata,2680,169376,30488,138888,67
+2026-08,West,Ecommerce,Ragi Choco Cookies,2357,243242,43784,199458,77
+2026-08,West,Quick Commerce,Classic Salted Makhana,3566,414441,37300,377141,35
+2026-08,West,Quick Commerce,Millet Chips Masala,3072,237220,21350,215870,26
+2026-08,West,Quick Commerce,Roasted Chana Chatpata,2771,170749,15367,155382,24
+2026-08,West,Quick Commerce,Ragi Choco Cookies,2284,229816,20683,209133,26
+2026-08,West,D2C Website,Classic Salted Makhana,1800,268200,26820,241380,38
+2026-08,West,D2C Website,Millet Chips Masala,1626,160974,16097,144877,41
+2026-08,West,D2C Website,Roasted Chana Chatpata,1333,105307,10531,94776,25
+2026-08,West,D2C Website,Ragi Choco Cookies,1124,144996,14500,130496,17
+2026-08,East,General Trade,Classic Salted Makhana,1276,142593,4278,138315,6
+2026-08,East,General Trade,Millet Chips Masala,1077,79967,2399,77568,4
+2026-08,East,General Trade,Roasted Chana Chatpata,1029,60968,1829,59139,5
+2026-08,East,General Trade,Ragi Choco Cookies,762,73724,2212,71512,3
+2026-08,East,Modern Trade,Classic Salted Makhana,1951,203489,12209,191280,23
+2026-08,East,Modern Trade,Millet Chips Masala,1712,118642,7119,111523,21
+2026-08,East,Modern Trade,Roasted Chana Chatpata,1396,77199,4632,72567,11
+2026-08,East,Modern Trade,Ragi Choco Cookies,1285,116036,6962,109074,11
+2026-08,East,Ecommerce,Classic Salted Makhana,2492,297046,53468,243578,103
+2026-08,East,Ecommerce,Millet Chips Masala,2050,162360,29225,133135,89
+2026-08,East,Ecommerce,Roasted Chana Chatpata,1762,111358,20044,91314,44
+2026-08,East,Ecommerce,Ragi Choco Cookies,1540,158928,28607,130321,69
+2026-08,East,Quick Commerce,Classic Salted Makhana,2520,292874,26359,266515,30
+2026-08,East,Quick Commerce,Millet Chips Masala,2098,162008,14581,147427,26
+2026-08,East,Quick Commerce,Roasted Chana Chatpata,1901,117140,10543,106597,24
+2026-08,East,Quick Commerce,Ragi Choco Cookies,1586,159583,14362,145221,17
+2026-08,East,D2C Website,Classic Salted Makhana,1315,195935,19594,176341,19
+2026-08,East,D2C Website,Millet Chips Masala,1006,99594,9959,89635,22
+2026-08,East,D2C Website,Roasted Chana Chatpata,887,70073,7007,63066,12
+2026-08,East,D2C Website,Ragi Choco Cookies,770,99330,9933,89397,11
+2026-09,North,General Trade,Classic Salted Makhana,4094,457504,13725,443779,15
+2026-09,North,General Trade,Millet Chips Masala,3532,262251,7868,254383,18
+2026-09,North,General Trade,Roasted Chana Chatpata,3139,185986,5580,180406,16
+2026-09,North,General Trade,Ragi Choco Cookies,2613,252808,7584,245224,13
+2026-09,North,General Trade,Peri Peri Makhana,1231,146797,4404,142393,6
+2026-09,North,Modern Trade,Classic Salted Makhana,2675,279002,19530,259472,26
+2026-09,North,Modern Trade,Millet Chips Masala,2285,158350,11085,147265,16
+2026-09,North,Modern Trade,Roasted Chana Chatpata,2105,116406,8148,108258,16
+2026-09,North,Modern Trade,Ragi Choco Cookies,1816,163985,11479,152506,15
+2026-09,North,Modern Trade,Peri Peri Makhana,861,95829,6708,89121,9
+2026-09,North,E-commerce,Classic Salted Makhana,3240,386208,84966,301242,102
+2026-09,North,E-commerce,Millet Chips Masala,2791,221047,48630,172417,106
+2026-09,North,E-commerce,Roasted Chana Chatpata,2491,157431,34635,122796,66
+2026-09,North,E-commerce,Ragi Choco Cookies,2122,218990,48178,170812,85
+2026-09,North,E-commerce,Peri Peri Makhana,1033,131398,28908,102490,46
+2026-09,North,Quick Commerce,Classic Salted Makhana,3735,434082,43408,390674,44
+2026-09,North,Quick Commerce,Millet Chips Masala,3292,254208,25421,228787,32
+2026-09,North,Quick Commerce,Roasted Chana Chatpata,2935,180855,18086,162769,33
+2026-09,North,Quick Commerce,Ragi Choco Cookies,2339,235350,23535,211815,23
+2026-09,North,Quick Commerce,Peri Peri Makhana,1140,141383,14138,127245,8
+2026-09,North,D2C Website,Classic Salted Makhana,1676,249724,29967,219757,43
+2026-09,North,D2C Website,Millet Chips Masala,1505,148995,17879,131116,29
+2026-09,North,D2C Website,Roasted Chana Chatpata,1374,108546,13026,95520,28
+2026-09,North,D2C Website,Ragi Choco Cookies,1116,143964,17276,126688,26
+2026-09,North,D2C Website,Peri Peri Makhana,574,91266,10952,80314,13
+2026-09,South,General Trade,Classic Salted Makhana,3430,383302,11499,371803,16
+2026-09,South,General Trade,Millet Chips Masala,3039,225646,6769,218877,13
+2026-09,South,General Trade,Roasted Chana Chatpata,2897,171647,5149,166498,16
+2026-09,South,General Trade,Ragi Choco Cookies,2383,230555,6917,223638,11
+2026-09,South,General Trade,Peri Peri Makhana,1187,141550,4246,137304,8
+2026-09,South,Modern Trade,Classic Salted Makhana,2375,247712,17340,230372,27
+2026-09,South,Modern Trade,Millet Chips Masala,2199,152391,10667,141724,23
+2026-09,South,Modern Trade,Roasted Chana Chatpata,1880,103964,7277,96687,18
+2026-09,South,Modern Trade,Ragi Choco Cookies,1702,153691,10758,142933,18
+2026-09,South,Modern Trade,Peri Peri Makhana,809,90042,6303,83739,9
+2026-09,South,E-commerce,Classic Salted Makhana,2807,334594,73611,260983,76
+2026-09,South,E-commerce,Millet Chips Masala,2641,209167,46017,163150,82
+2026-09,South,E-commerce,Roasted Chana Chatpata,2332,147382,32424,114958,69
+2026-09,South,E-commerce,Ragi Choco Cookies,1952,201446,44318,157128,60
+2026-09,South,E-commerce,Peri Peri Makhana,941,119695,26333,93362,36
+2026-09,South,Quick Commerce,Classic Salted Makhana,3061,355749,35575,320174,32
+2026-09,South,Quick Commerce,Millet Chips Masala,2742,211737,21174,190563,33
+2026-09,South,Quick Commerce,Roasted Chana Chatpata,2590,159596,15960,143636,19
+2026-09,South,Quick Commerce,Ragi Choco Cookies,2143,215629,21563,194066,19
+2026-09,South,Quick Commerce,Peri Peri Makhana,1122,139150,13915,125235,13
+2026-09,South,D2C Website,Classic Salted Makhana,1607,239443,28733,210710,27
+2026-09,South,D2C Website,Millet Chips Masala,1408,139392,16727,122665,27
+2026-09,South,D2C Website,Roasted Chana Chatpata,1209,95511,11461,84050,21
+2026-09,South,D2C Website,Ragi Choco Cookies,991,127839,15341,112498,21
+2026-09,South,D2C Website,Peri Peri Makhana,487,77433,9292,68141,8
+2026-09,West,General Trade,Classic Salted Makhana,4169,465886,13977,451909,24
+2026-09,West,General Trade,Millet Chips Masala,3718,276062,8282,267780,18
+2026-09,West,General Trade,Roasted Chana Chatpata,3407,201865,6056,195809,19
+2026-09,West,General Trade,Ragi Choco Cookies,2610,252518,7576,244942,10
+2026-09,West,General Trade,Peri Peri Makhana,1341,159914,4797,155117,7
+2026-09,West,Modern Trade,Classic Salted Makhana,2833,295482,20684,274798,27
+2026-09,West,Modern Trade,Millet Chips Masala,2500,173250,12128,161122,22
+2026-09,West,Modern Trade,Roasted Chana Chatpata,2243,124038,8683,115355,29
+2026-09,West,Modern Trade,Ragi Choco Cookies,1902,171751,12023,159728,17
+2026-09,West,Modern Trade,Peri Peri Makhana,977,108740,7612,101128,8
+2026-09,West,E-commerce,Classic Salted Makhana,3388,403850,88847,315003,86
+2026-09,West,E-commerce,Millet Chips Masala,3041,240847,52986,187861,87
+2026-09,West,E-commerce,Roasted Chana Chatpata,2605,164636,36220,128416,87
+2026-09,West,E-commerce,Ragi Choco Cookies,2282,235502,51810,183692,77
+2026-09,West,E-commerce,Peri Peri Makhana,1113,141574,31146,110428,39
+2026-09,West,Quick Commerce,Classic Salted Makhana,3544,411884,41188,370696,31
+2026-09,West,Quick Commerce,Millet Chips Masala,3129,241621,24162,217459,33
+2026-09,West,Quick Commerce,Roasted Chana Chatpata,2940,181163,18116,163047,26
+2026-09,West,Quick Commerce,Ragi Choco Cookies,2473,248833,24883,223950,32
+2026-09,West,Quick Commerce,Peri Peri Makhana,1269,157381,15738,141643,13
+2026-09,West,D2C Website,Classic Salted Makhana,1848,275352,33042,242310,47
+2026-09,West,D2C Website,Millet Chips Masala,1534,151866,18224,133642,34
+2026-09,West,D2C Website,Roasted Chana Chatpata,1503,118737,14248,104489,30
+2026-09,West,D2C Website,Ragi Choco Cookies,1234,159186,19102,140084,22
+2026-09,West,D2C Website,Peri Peri Makhana,586,93174,11181,81993,10
+2026-09,East,General Trade,Classic Salted Makhana,789,88171,2645,85526,4
+2026-09,East,General Trade,Millet Chips Masala,716,53163,1595,51568,4
+2026-09,East,General Trade,Roasted Chana Chatpata,666,39460,1184,38276,4
+2026-09,East,General Trade,Ragi Choco Cookies,536,51858,1556,50302,2
+2026-09,East,General Trade,Peri Peri Makhana,278,33152,995,32157,2
+2026-09,East,Modern Trade,Classic Salted Makhana,1713,178666,12507,166159,14
+2026-09,East,Modern Trade,Millet Chips Masala,1545,107068,7495,99573,17
+2026-09,East,Modern Trade,Roasted Chana Chatpata,1450,80185,5613,74572,17
+2026-09,East,Modern Trade,Ragi Choco Cookies,1203,108631,7604,101027,10
+2026-09,East,Modern Trade,Peri Peri Makhana,572,63664,4456,59208,4
+2026-09,East,E-commerce,Classic Salted Makhana,2102,250558,55123,195435,61
+2026-09,East,E-commerce,Millet Chips Masala,1866,147787,32513,115274,69
+2026-09,East,E-commerce,Roasted Chana Chatpata,1798,113634,24999,88635,82
+2026-09,East,E-commerce,Ragi Choco Cookies,1496,154387,33965,120422,50
+2026-09,East,E-commerce,Peri Peri Makhana,721,91711,20176,71535,31
+2026-09,East,Quick Commerce,Classic Salted Makhana,2322,269863,26986,242877,17
+2026-09,East,Quick Commerce,Millet Chips Masala,2120,163706,16371,147335,17
+2026-09,East,Quick Commerce,Roasted Chana Chatpata,1985,122316,12232,110084,15
+2026-09,East,Quick Commerce,Ragi Choco Cookies,1552,156162,15616,140546,18
+2026-09,East,Quick Commerce,Peri Peri Makhana,851,105541,10554,94987,9
+2026-09,East,D2C Website,Classic Salted Makhana,1158,172542,20705,151837,24
+2026-09,East,D2C Website,Millet Chips Masala,980,97020,11642,85378,18
+2026-09,East,D2C Website,Roasted Chana Chatpata,890,70310,8437,61873,17
+2026-09,East,D2C Website,Ragi Choco Cookies,807,104103,12492,91611,12
+2026-09,East,D2C Website,Peri Peri Makhana,410,65190,7823,57367,10
+2026-10,North,General Trade,Classic Salted Makhana,3803,424985,16999,407986,24
+2026-10,North,General Trade,Millet Chips Masala,3336,247698,9908,237790,19
+2026-10,North,General Trade,Roasted Chana Chatpata,3229,191318,7653,183665,21
+2026-10,North,General Trade,Ragi Choco Cookies,2697,260935,10437,250498,10
+2026-10,North,General Trade,Peri Peri Makhana,2166,258296,10332,247964,12
+2026-10,North,Modern Trade,Classic Salted Makhana,2954,308102,30810,277292,28
+2026-10,North,Modern Trade,Millet Chips Masala,2526,175052,17505,157547,19
+2026-10,North,Modern Trade,Roasted Chana Chatpata,2427,134213,13421,120792,25
+2026-10,North,Modern Trade,Ragi Choco Cookies,1954,176446,17645,158801,18
+2026-10,North,Modern Trade,Peri Peri Makhana,1515,168620,16862,151758,18
+2026-10,North,E-commerce,Classic Salted Makhana,3500,417200,108472,308728,144
+2026-10,North,E-commerce,Millet Chips Masala,3068,242986,63176,179810,127
+2026-10,North,E-commerce,Roasted Chana Chatpata,3035,191812,49871,141941,119
+2026-10,North,E-commerce,Ragi Choco Cookies,2406,248299,64558,183741,97
+2026-10,North,E-commerce,Peri Peri Makhana,1935,246132,63994,182138,73
+2026-10,North,Quick Commerce,Classic Salted Makhana,4144,481616,48162,433454,44
+2026-10,North,Quick Commerce,Millet Chips Masala,3671,283475,28348,255127,45
+2026-10,North,Quick Commerce,Roasted Chana Chatpata,3639,224235,22424,201811,32
+2026-10,North,Quick Commerce,Ragi Choco Cookies,2989,300753,30075,270678,32
+2026-10,North,Quick Commerce,Peri Peri Makhana,2235,277185,27718,249467,21
+2026-10,North,D2C Website,Classic Salted Makhana,1731,257919,38688,219231,37
+2026-10,North,D2C Website,Millet Chips Masala,1682,166518,24978,141540,29
+2026-10,North,D2C Website,Roasted Chana Chatpata,1601,126479,18972,107507,39
+2026-10,North,D2C Website,Ragi Choco Cookies,1252,161508,24226,137282,32
+2026-10,North,D2C Website,Peri Peri Makhana,1066,169494,25424,144070,21
+2026-10,South,General Trade,Classic Salted Makhana,3430,383302,15332,367970,17
+2026-10,South,General Trade,Millet Chips Masala,3363,249703,9988,239715,15
+2026-10,South,General Trade,Roasted Chana Chatpata,3095,183379,7335,176044,13
+2026-10,South,General Trade,Ragi Choco Cookies,2592,250776,10031,240745,14
+2026-10,South,General Trade,Peri Peri Makhana,1936,230868,9235,221633,9
+2026-10,South,Modern Trade,Classic Salted Makhana,2662,2.78,0.28,2.5,29
+2026-10,South,Modern Trade,Millet Chips Masala,2361,1.64,0.16,1.47,22
+2026-10,South,Modern Trade,Roasted Chana Chatpata,2132,1.18,0.12,1.06,21
+2026-10,South,Modern Trade,Ragi Choco Cookies,1766,1.59,0.16,1.44,13
+2026-10,South,Modern Trade,Peri Peri Makhana,1412,1.57,0.16,1.41,17
+2026-10,South,E-commerce,Classic Salted Makhana,3117,371546,96602,274944,121
+2026-10,South,E-commerce,Millet Chips Masala,2902,229838,59758,170080,106
+2026-10,South,E-commerce,Roasted Chana Chatpata,2623,165774,43101,122673,106
+2026-10,South,E-commerce,Ragi Choco Cookies,2193,226318,58843,167475,70
+2026-10,South,E-commerce,Peri Peri Makhana,1725,219420,57049,162371,60
+2026-10,South,Quick Commerce,Classic Salted Makhana,3670,426527,42653,383874,36
+2026-10,South,Quick Commerce,Millet Chips Masala,3454,266718,26672,240046,42
+2026-10,South,Quick Commerce,Roasted Chana Chatpata,3090,190406,19041,171365,40
+2026-10,South,Quick Commerce,Ragi Choco Cookies,2733,274994,27499,247495,21
+2026-10,South,Quick Commerce,Peri Peri Makhana,2069,256597,25660,230937,18
+2026-10,South,D2C Website,Classic Salted Makhana,1627,242423,36363,206060,40
+2026-10,South,D2C Website,Millet Chips Masala,1562,154638,23196,131442,22
+2026-10,South,D2C Website,Roasted Chana Chatpata,1367,107993,16199,91794,20
+2026-10,South,D2C Website,Ragi Choco Cookies,1134,146286,21943,124343,26
+2026-10,South,D2C Website,Peri Peri Makhana,993,157887,23683,134204,25
+2026-10,West,General Trade,Classic Salted Makhana,4032,450576,18023,432553,15
+2026-10,West,General Trade,Millet Chips Masala,3717,275987,11039,264948,19
+2026-10,West,General Trade,Roasted Chana Chatpata,3455,204709,8188,196521,15
+2026-10,West,General Trade,Ragi Choco Cookies,2705,261709,10468,251241,13
+2026-10,West,General Trade,Peri Peri Makhana,2167,258415,10337,248078,14
+2026-10,West,Modern Trade,Classic Salted Makhana,3057,318845,31884,286961,36
+2026-10,West,Modern Trade,Millet Chips Masala,2527,175121,17512,157609,27
+2026-10,West,Modern Trade,Roasted Chana Chatpata,2544,140683,14068,126615,24
+2026-10,West,Modern Trade,Ragi Choco Cookies,1972,178072,17807,160265,25
+2026-10,West,Modern Trade,Peri Peri Makhana,1661,184869,18487,166382,12
+2026-10,West,E-commerce,Classic Salted Makhana,3731,444735,115631,329104,114
+2026-10,West,E-commerce,Millet Chips Masala,3471,274903,71475,203428,126
+2026-10,West,E-commerce,Roasted Chana Chatpata,3191,201671,52434,149237,108
+2026-10,West,E-commerce,Ragi Choco Cookies,2689,277505,72151,205354,89
+2026-10,West,E-commerce,Peri Peri Makhana,1959,249185,64788,184397,74
+2026-10,West,Quick Commerce,Classic Salted Makhana,4542,527871,52787,475084,36
+2026-10,West,Quick Commerce,Millet Chips Masala,3875,299228,29923,269305,28
+2026-10,West,Quick Commerce,Roasted Chana Chatpata,3623,223249,22325,200924,38
+2026-10,West,Quick Commerce,Ragi Choco Cookies,3154,317355,31736,285619,30
+2026-10,West,Quick Commerce,Peri Peri Makhana,2469,306205,30620,275585,29
+2026-10,West,D2C Website,Classic Salted Makhana,1868,278332,41750,236582,44
+2026-10,West,D2C Website,Millet Chips Masala,1815,179685,26953,152732,35
+2026-10,West,D2C Website,Roasted Chana Chatpata,1582,124978,18747,106231,36
+2026-10,West,D2C Website,Ragi Choco Cookies,1360,175440,26316,149124,22
+2026-10,West,D2C Website,Peri Peri Makhana,1062,168858,25329,143529,25
+2026-10,East,General Trade,Classic Salted Makhana,1472,164496,6580,157916,5
+2026-10,East,General Trade,Millet Chips Masala,1253,93035,3721,89314,6
+2026-10,East,General Trade,Roasted Chana Chatpata,1160,68730,2749,65981,5
+2026-10,East,General Trade,Ragi Choco Cookies,966,93460,3738,89722,6
+2026-10,East,General Trade,Peri Peri Makhana,802,95638,3826,91812,4
+2026-10,East,Modern Trade,Classic Salted Makhana,1850,192955,19296,173659,15
+2026-10,East,Modern Trade,Millet Chips Masala,1704,118087,11809,106278,13
+2026-10,East,Modern Trade,Roasted Chana Chatpata,1621,89641,8964,80677,12
+2026-10,East,Modern Trade,Ragi Choco Cookies,1351,121995,12200,109795,15
+2026-10,East,Modern Trade,Peri Peri Makhana,1071,119202,11920,107282,10
+2026-10,East,E-commerce,Classic Salted Makhana,2437,290490,75527,214963,67
+2026-10,East,E-commerce,Millet Chips Masala,2064,163469,42502,120967,75
+2026-10,East,E-commerce,Roasted Chana Chatpata,2045,129244,33603,95641,67
+2026-10,East,E-commerce,Ragi Choco Cookies,1685,173892,45212,128680,58
+2026-10,East,E-commerce,Peri Peri Makhana,1284,163325,42464,120861,52
+2026-10,East,Quick Commerce,Classic Salted Makhana,2946,342384,34238,308146,29
+2026-10,East,Quick Commerce,Millet Chips Masala,2684,207258,20726,186532,28
+2026-10,East,Quick Commerce,Roasted Chana Chatpata,2411,148566,14857,133709,21
+2026-10,East,Quick Commerce,Ragi Choco Cookies,2095,210799,21080,189719,21
+2026-10,East,Quick Commerce,Peri Peri Makhana,1677,207982,20798,187184,15
+2026-10,East,D2C Website,Classic Salted Makhana,1316,196084,29413,166671,30
+2026-10,East,D2C Website,Millet Chips Masala,1139,112761,16914,95847,29
+2026-10,East,D2C Website,Roasted Chana Chatpata,1115,88085,13213,74872,18
+2026-10,East,D2C Website,Ragi Choco Cookies,880,113520,17028,96492,22
+2026-10,East,D2C Website,Peri Peri Makhana,746,118614,17792,100822,17
+2026-11,North,General Trade,Classic Salted Makhana,3562,398054,15922,382132,14
+2026-11,North,General Trade,Millet Chips Masala,3602,267448,10698,256750,21
+2026-11,North,General Trade,Roasted Chana Chatpata,3045,180416,7217,173199,14
+2026-11,North,General Trade,Ragi Choco Cookies,2610,252518,10101,242417,17
+2026-11,North,General Trade,Peri Peri Makhana,2740,326745,13070,313675,16
+2026-11,North,Modern Trade,Classic Salted Makhana,2781,290058,29006,261052,24
+2026-11,North,Modern Trade,Millet Chips Masala,2425,168052,16805,151247,30
+2026-11,North,Modern Trade,Roasted Chana Chatpata,2343,129568,12957,116611,30
+2026-11,North,Modern Trade,Ragi Choco Cookies,1805,162992,16299,146693,23
+2026-11,North,Modern Trade,Peri Peri Makhana,1849,205794,20579,185215,20
+2026-11,North,E-commerce,Classic Salted Makhana,3275,390380,93691,296689,98
+2026-11,North,E-commerce,Millet Chips Masala,3271,259063,62175,196888,138
+2026-11,North,E-commerce,Roasted Chana Chatpata,2975,188020,45125,142895,107
+2026-11,North,E-commerce,Ragi Choco Cookies,2460,253872,60929,192943,62
+2026-11,North,E-commerce,Peri Peri Makhana,2525,321180,77083,244097,92
+2026-11,North,Quick Commerce,Classic Salted Makhana,4267,495911,49591,446320,47
+2026-11,North,Quick Commerce,Millet Chips Masala,4036,311660,31166,280494,30
+2026-11,North,Quick Commerce,Roasted Chana Chatpata,3781,232985,23298,209687,46
+2026-11,North,Quick Commerce,Ragi Choco Cookies,2984,300250,30025,270225,38
+2026-11,North,Quick Commerce,Peri Peri Makhana,3115,386322,38632,347690,32
+2026-11,North,D2C Website,Classic Salted Makhana,1857,276693,33203,243490,38
+2026-11,North,D2C Website,Millet Chips Masala,1709,169191,20303,148888,37
+2026-11,North,D2C Website,Roasted Chana Chatpata,1632,128928,15471,113457,38
+2026-11,North,D2C Website,Ragi Choco Cookies,1289,166281,19954,146327,32
+2026-11,North,D2C Website,Peri Peri Makhana,1230,195570,23468,172102,26
+2026-11,South,General Trade,Classic Salted Makhana,3345,373804,14952,358852,20
+2026-11,South,General Trade,Millet Chips Masala,3090,229432,9177,220255,12
+2026-11,South,General Trade,Roasted Chana Chatpata,3063,181483,7259,174224,19
+2026-11,South,General Trade,Ragi Choco Cookies,2565,248164,9927,238237,11
+2026-11,South,General Trade,Peri Peri Makhana,2357,281072,11243,269829,10
+2026-11,South,Modern Trade,Classic Salted Makhana,2321,242080,24208,217872,30
+2026-11,South,Modern Trade,Millet Chips Masala,2212,153292,15329,137963,25
+2026-11,South,Modern Trade,Roasted Chana Chatpata,1996,110379,11038,99341,23
+2026-11,South,Modern Trade,Ragi Choco Cookies,1749,157935,15794,142141,16
+2026-11,South,Modern Trade,Peri Peri Makhana,1721,191547,19155,172392,20
+2026-11,South,E-commerce,Classic Salted Makhana,3096,369043,88570,280473,129
+2026-11,South,E-commerce,Millet Chips Masala,2880,228096,54743,173353,89
+2026-11,South,E-commerce,Roasted Chana Chatpata,2585,163372,39209,124163,87
+2026-11,South,E-commerce,Ragi Choco Cookies,2185,225492,54118,171374,74
+2026-11,South,E-commerce,Peri Peri Makhana,2188,278314,66795,211519,58
+2026-11,South,Quick Commerce,Classic Salted Makhana,3825,444542,44454,400088,35
+2026-11,South,Quick Commerce,Millet Chips Masala,3465,267567,26757,240810,36
+2026-11,South,Quick Commerce,Roasted Chana Chatpata,3416,210494,21049,189445,40
+2026-11,South,Quick Commerce,Ragi Choco Cookies,2968,298640,29864,268776,25
+2026-11,South,Quick Commerce,Peri Peri Makhana,2752,341303,34130,307173,31
+2026-11,South,D2C Website,Classic Salted Makhana,1676,249724,29967,219757,40
+2026-11,South,D2C Website,Millet Chips Masala,1570,155430,18652,136778,28
+2026-11,South,D2C Website,Roasted Chana Chatpata,1348,106492,12779,93713,22
+2026-11,South,D2C Website,Ragi Choco Cookies,1149,148221,17787,130434,17
+2026-11,South,D2C Website,Peri Peri Makhana,1135,180465,21656,158809,26
+2026-11,West,General Trade,Classic Salted Makhana,3732,417051,16682,400369,17
+2026-11,West,General Trade,Millet Chips Masala,3525,261731,10469,251262,21
+2026-11,West,General Trade,Roasted Chana Chatpata,3172,187941,7518,180423,14
+2026-11,West,General Trade,Ragi Choco Cookies,2951,285509,11420,274089,18
+2026-11,West,General Trade,Peri Peri Makhana,2726,325076,13003,312073,10
+2026-11,West,Modern Trade,Classic Salted Makhana,2615,272744,27274,245470,31
+2026-11,West,Modern Trade,Millet Chips Masala,2641,183021,18302,164719,24
+2026-11,West,Modern Trade,Roasted Chana Chatpata,2495,137974,13797,124177,29
+2026-11,West,Modern Trade,Ragi Choco Cookies,2098,189449,18945,170504,21
+2026-11,West,Modern Trade,Peri Peri Makhana,2063,229612,22961,206651,20
+2026-11,West,E-commerce,Classic Salted Makhana,3340,398128,95551,302577,130
+2026-11,West,E-commerce,Millet Chips Masala,3086,244411,58659,185752,79
+2026-11,West,E-commerce,Roasted Chana Chatpata,3177,200786,48189,152597,94
+2026-11,West,E-commerce,Ragi Choco Cookies,2483,256246,61499,194747,91
+2026-11,West,E-commerce,Peri Peri Makhana,2481,315583,75740,239843,73
+2026-11,West,Quick Commerce,Classic Salted Makhana,4526,526012,52601,473411,39
+2026-11,West,Quick Commerce,Millet Chips Masala,4214,325405,32540,292865,53
+2026-11,West,Quick Commerce,Roasted Chana Chatpata,3913,241119,24112,217007,34
+2026-11,West,Quick Commerce,Ragi Choco Cookies,3228,324801,32480,292321,32
+2026-11,West,Quick Commerce,Peri Peri Makhana,3243,402197,40220,361977,37
+2026-11,West,D2C Website,Classic Salted Makhana,1929,287421,34491,252930,45
+2026-11,West,D2C Website,Millet Chips Masala,1655,163845,19661,144184,39
+2026-11,West,D2C Website,Roasted Chana Chatpata,1610,127190,15263,111927,26
+2026-11,West,D2C Website,Ragi Choco Cookies,1434,184986,22198,162788,31
+2026-11,West,D2C Website,Peri Peri Makhana,1343,213537,25624,187913,28
+2026-11,East,General Trade,Classic Salted Makhana,1776,198468,7939,190529,9
+2026-11,East,General Trade,Millet Chips Masala,1654,122810,4912,117898,10
+2026-11,East,General Trade,Roasted Chana Chatpata,1736,102858,4114,98744,6
+2026-11,East,General Trade,Ragi Choco Cookies,1337,129355,5174,124181,5
+2026-11,East,General Trade,Peri Peri Makhana,1289,153713,6149,147564,5
+2026-11,East,Modern Trade,Classic Salted Makhana,1700,177310,17731,159579,22
+2026-11,East,Modern Trade,Millet Chips Masala,1655,114692,11469,103223,12
+2026-11,East,Modern Trade,Roasted Chana Chatpata,1616,89365,8936,80429,17
+2026-11,East,Modern Trade,Ragi Choco Cookies,1306,117932,11793,106139,17
+2026-11,East,Modern Trade,Peri Peri Makhana,1235,137456,13746,123710,12
+2026-11,East,E-commerce,Classic Salted Makhana,2200,262240,62938,199302,68
+2026-11,East,E-commerce,Millet Chips Masala,2232,176774,42426,134348,77
+2026-11,East,E-commerce,Roasted Chana Chatpata,2031,128359,30806,97553,79
+2026-11,East,E-commerce,Ragi Choco Cookies,1574,162437,38985,123452,52
+2026-11,East,E-commerce,Peri Peri Makhana,1696,215731,51775,163956,72
+2026-11,East,Quick Commerce,Classic Salted Makhana,3051,354587,35459,319128,27
+2026-11,East,Quick Commerce,Millet Chips Masala,2606,201235,20124,181111,20
+2026-11,East,Quick Commerce,Roasted Chana Chatpata,2382,146779,14678,132101,17
+2026-11,East,Quick Commerce,Ragi Choco Cookies,2113,212610,21261,191349,27
+2026-11,East,Quick Commerce,Peri Peri Makhana,1996,247544,24754,222790,18
+2026-11,East,D2C Website,Classic Salted Makhana,1242,185058,22207,162851,17
+2026-11,East,D2C Website,Millet Chips Masala,1063,105237,12628,92609,17
+2026-11,East,D2C Website,Roasted Chana Chatpata,1025,80975,9717,71258,20
+2026-11,East,D2C Website,Ragi Choco Cookies,842,108618,13034,95584,16
+2026-11,East,D2C Website,Peri Peri Makhana,843,134037,16084,117953,21
