@@ -19,6 +19,7 @@ You also learn where AI breaks, with experiments you can run yourself.
 
 | File | What it's for |
 |---|---|
+| [Slides (PDF)](slides/insights-you-can-defend.pdf) | The workshop deck, 29 slides. A web version is in [`slides/index.html`](slides/index.html) |
 | [Lab handbook](resources/lab-handbook.md) | Pre-work and Labs 0–4, with copy-paste prompts and checklists. **Start here.** |
 | [Break the AI](resources/break-the-ai.md) | 16 experiments showing what AI can't reliably do, and the safe fix for each |
 | [Prompt pack](resources/prompt-pack.md) | 10 power techniques plus ready prompts for marketing, sales, product, finance and consulting/ops |
