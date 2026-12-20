@@ -1,8 +1,8 @@
-# The Intern's AI Tool Map
+# AI Tool Map
 
 Organised by **the job you need done**, not by brand. Tools change monthly: features, limits and pricing below were checked as of mid-2026. **Confirm before you rely on them, and always check your company's approved-tools list first.**
 
-**Free tier key:** ✅ usable free · 🟡 free but limited (credits, caps) · 💼 paid or enterprise (ask whether your institute or company has access)
+**Free tier key:** ✅ usable free · 🟡 free but limited (credits, caps) · 💼 paid or enterprise (ask whether your company has access)
 
 ---
 
@@ -27,7 +27,7 @@ Organised by **the job you need done**, not by brand. Tools change monthly: feat
 | **Consensus / Elicit** | Academic papers: real citations, summarised findings | 🟡 |
 | **Google Trends** | Search interest over time and by state: quick demand signals | ✅ |
 | **Screener.in** | Indian listed-company financials | ✅ |
-| **Tracxn / Crunchbase / Statista** | Startups, funding, market sizing | 💼 (check the XLRI library) |
+| **Tracxn / Crunchbase / Statista** | Startups, funding, market sizing | 💼 (check whether your company or library has access) |
 | **Similarweb** | Website traffic estimates for competitors | 🟡 |
 
 ## 3. Analyse data (spreadsheets to insights)
@@ -80,13 +80,13 @@ Organised by **the job you need done**, not by brand. Tools change monthly: feat
 | **Vibe-coding: Lovable, Bolt, v0, Replit, Claude / Gemini Canvas** | Describe an app → working prototype (calculators, dashboards, mock-ups) | 🟡 |
 | **Custom GPTs / Gems / Projects** | Reusable assistants with your instructions and files | 🟡 |
 
-**Intern superpower:** build one small tool your team will use (a pricing calculator, a review dashboard, a weekly-report template). It's the kind of thing people remember at PPO time.
+**Worth trying:** build one small tool your team will use, such as a pricing calculator, a review dashboard or a weekly-report template.
 
 ---
 
-## Which tool for which internship task?
+## Which tool for which task?
 
-| Task in week 1–8 | Start with |
+| Task | Start with |
 |---|---|
 | Understand the industry | Perplexity → Deep Research → NotebookLM (with company docs, if approved) |
 | Competitor landscape | Deep Research + your own verification + Screener/Tracxn |

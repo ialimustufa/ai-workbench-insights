@@ -1,8 +1,8 @@
-# Student Lab Handbook: The AI-Augmented Intern
+# Lab Handbook: Insights You Can Defend
 
-**XLRI Jamshedpur · AI for Managers workshop**
+**The AI Workbench · hands-on workshop**
 
-You're a summer intern at **MunchMitra**, a *fictional* Indian D2C healthy-snacks brand (makhana, millet chips, roasted chana, ragi cookies). It's the first week of December 2026. Your manager, Priya (Brand Manager), needs answers fast.
+You've just joined the brand team at **MunchMitra**, a *fictional* Indian D2C healthy-snacks brand (makhana, millet chips, roasted chana, ragi cookies). It's the first week of December 2026. Your manager, Priya (Brand Manager), needs answers fast.
 
 All data in this pack is **synthetic**: made up for training, with deliberate mistakes hidden in it. Finding them is part of the exercise.
 
@@ -58,7 +58,7 @@ A one-line prompt gets a generic answer. A five-line brief gets a usable one.
 **Prompt (copy-paste, then edit):**
 ```
 ROLE: You are a market research analyst covering Indian FMCG.
-CONTEXT: I'm interning at a D2C healthy-snacks brand in India (makhana, millet
+CONTEXT: I work at a D2C healthy-snacks brand in India (makhana, millet
 chips, roasted chana). My manager needs a competitor landscape for a strategy
 discussion tomorrow.
 TASK:
@@ -168,7 +168,7 @@ WHAT (the fact, with numbers) -> SO WHAT (why it matters) -> NOW WHAT (action).
 ```
 ROLE: You are a sharp chief-of-staff.
 CONTEXT: This is an unedited auto-transcript of our weekly brand review on
-Monday 30 Nov 2026. I'm the intern (Kabir) and must send the summary today.
+Monday 30 Nov 2026. I'm Kabir, the brand analyst, and must send the summary today.
 TASK:
 1. Decisions made.
 2. Action items as a table: owner | action | deadline (convert to actual
@@ -191,22 +191,22 @@ CHECKS: Only include what was actually said. Mark inferred deadlines as
 
 ## Break the AI (try at home)
 
-See **[break-the-ai.md](break-the-ai.md)**: 16 experiments, including the fake citation, the company that doesn't exist, the yes-man and the biased judge. Try at least 3 before your internship starts.
+See **[break-the-ai.md](break-the-ai.md)**: 16 experiments, including the fake citation, the company that doesn't exist, the yes-man and the biased judge. Try at least 3 this week.
 
 ---
 
-## Your three habits for the summer
+## Three habits to keep
 
 1. **Brief it like a person.** Use the 5-line brief.
 2. **Code for numbers, sources for facts.** And actually click the source.
 3. **Check before you ship.** Data check first, verify after. You own every number you present.
 
-## Day-1 checklist for your internship
+## Checklist for using AI at your company
 
 - [ ] Ask: *"Which AI tools are approved here, and what data can I use with them?"*
 - [ ] Never paste confidential company or client data into a personal AI account.
 - [ ] Set up a **prompt library** (a doc of prompts that worked) and add to it weekly.
-- [ ] Load your onboarding documents into the company-approved document-Q&A tool (NotebookLM or similar, if approved).
+- [ ] Load your team's key documents into the company-approved document-Q&A tool (NotebookLM or similar, if approved).
 - [ ] When AI helped you make something, say so.
 
 More prompts by role: **[prompt-pack.md](prompt-pack.md)** · Tool guide: **[tool-map.md](tool-map.md)** · Sources: **[evidence-and-sources.md](evidence-and-sources.md)**

@@ -1,4 +1,4 @@
-# Prompt Pack for Summer Interns
+# Prompt Pack
 
 Copy, paste, and replace the `[brackets]`. Every prompt follows the **5-line brief**: Role, Context, Task, Format, Checks.
 
@@ -23,12 +23,12 @@ Copy, paste, and replace the `[brackets]`. Every prompt follows the **5-line bri
 
 ---
 
-## Everyone (week 1)
+## Everyone
 
 **Get up to speed on a company or industry**
 ```
 ROLE: You are an industry analyst briefing a new joiner.
-CONTEXT: I start an internship in [function] at [company] in [industry] next week.
+CONTEXT: I am starting work in [function] at [company] in [industry].
 TASK: Give me (1) how this industry makes money, (2) the top 5 players and how
 they differ, (3) 5 key metrics people in [function] track, with definitions,
 (4) 10 terms or acronyms I'll hear in week 1, (5) 5 smart questions to ask my
@@ -39,7 +39,7 @@ CHECKS: Cite sources for facts and numbers. Flag anything older than 2025.
 
 **Understand my project brief**
 ```
-Here's my internship project brief: [paste].
+Here's my project brief: [paste].
 1. Restate the problem in one sentence. 2. Build an issue tree (MECE) of the
 questions I need to answer. 3. For each branch: the data I'd need and where
 I'd likely find it. 4. Five clarifying questions for my manager.

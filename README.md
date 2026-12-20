@@ -1,8 +1,8 @@
-# The AI-Augmented Intern
+# Insights You Can Defend
 
-**Hands-on AI workshop resources for MBA students heading into summer internships.**
+**The AI Workbench: a hands-on workshop on using AI for customer, competitor and sales analysis.**
 
-Built for the *AI for Managers* session at XLRI Jamshedpur. In 60 minutes you practise the four jobs a manager is likely to hand an intern in week one, using AI tools:
+For working professionals in marketing, sales, product, finance and strategy. In 60 minutes you use AI tools on four everyday analysis jobs, and check the output before anyone else sees it:
 
 1. **Research a market:** build a competitor landscape and check its sources.
 2. **Read your customers:** turn 620 reviews into themes, numbers and quotes.
@@ -17,22 +17,22 @@ You also learn where AI breaks, with experiments you can run yourself.
 
 | File | What it's for |
 |---|---|
-| [Student handbook](student-resources/student-handbook.md) | Pre-work and Labs 0–4, with copy-paste prompts and checklists. **Start here.** |
-| [Break the AI](student-resources/break-the-ai.md) | 16 experiments showing what AI can't reliably do, and the safe fix for each |
-| [Prompt pack](student-resources/prompt-pack.md) | 10 power techniques plus ready prompts for marketing, sales, product, finance and consulting/ops |
-| [Tool map](student-resources/tool-map.md) | AI tools grouped by the job they do, with free-tier notes |
-| [Evidence & sources](student-resources/evidence-and-sources.md) | The studies and real-world cases behind the claims in the workshop |
-| [Data pack](student-resources/data/) | The files you'll analyse in the labs ([data dictionary](student-resources/data/README.md)) |
+| [Lab handbook](resources/lab-handbook.md) | Pre-work and Labs 0–4, with copy-paste prompts and checklists. **Start here.** |
+| [Break the AI](resources/break-the-ai.md) | 16 experiments showing what AI can't reliably do, and the safe fix for each |
+| [Prompt pack](resources/prompt-pack.md) | 10 power techniques plus ready prompts for marketing, sales, product, finance and consulting/ops |
+| [Tool map](resources/tool-map.md) | AI tools grouped by the job they do, with free-tier notes |
+| [Evidence & sources](resources/evidence-and-sources.md) | The studies and real-world cases behind the claims in the workshop |
+| [Data pack](resources/data/) | The files you'll analyse in the labs ([data dictionary](resources/data/README.md)) |
 
 ## Before the session (10 minutes)
 
 1. Create free accounts on at least **two** of [ChatGPT](https://chatgpt.com), [Gemini](https://gemini.google.com) and [Claude](https://claude.ai), plus [Perplexity](https://www.perplexity.ai) and [NotebookLM](https://notebooklm.google.com).
-2. Download the data pack. Click **Code → Download ZIP** at the top of this page, then unzip it. You need the files in `student-resources/data/` on your laptop. Don't rely on the venue Wi-Fi.
+2. Download the data pack. Click **Code → Download ZIP** at the top of this page, then unzip it. You need the files in `resources/data/` on your laptop. Don't rely on the venue Wi-Fi.
 3. Bring a charged laptop, and sit next to someone who uses a **different** AI tool from you.
 
 ## The case: MunchMitra
 
-You're a summer intern at **MunchMitra**, a *fictional* Indian D2C healthy-snacks brand (makhana, millet chips, roasted chana, ragi cookies). It's December 2026 and the brand team needs answers fast.
+You've just joined the brand team at **MunchMitra**, a *fictional* Indian D2C healthy-snacks brand (makhana, millet chips, roasted chana, ragi cookies). It's December 2026 and the brand team needs answers fast.
 
 | File | What it is |
 |---|---|
@@ -53,7 +53,7 @@ FORMAT:   Table? Bullets? Email under 150 words? Chart?
 CHECKS:   Use code for numbers. Cite sources. Say "not found" instead of guessing.
 ```
 
-## Three habits for your internship
+## Three habits to keep
 
 1. **Brief it like a person.** Use the 5-line brief, not one line.
 2. **Code for numbers, sources for facts.** And actually click the source.

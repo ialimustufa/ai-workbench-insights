@@ -16,7 +16,7 @@ Dell'Acqua, McFowland, Mollick, Lifshitz-Assaf, Kellogg, Rajendran, Krayer, Cand
 **Generative AI at Work: customer-support agents (2023)**
 Brynjolfsson, Li & Raymond. NBER Working Paper 31161 (later published in the *Quarterly Journal of Economics*).
 - About **14%** average productivity gain (issues resolved per hour); about **34%** for novice and low-skilled workers; little gain for the most experienced.
-- **Takeaway for interns:** AI narrows the experience gap. That's your opportunity.
+- **Takeaway:** AI narrows the experience gap, which matters most for new joiners and people moving into a new function.
 - https://www.nber.org/papers/w31161
 
 ---
@@ -37,7 +37,7 @@ Deloitte agreed to refund the final instalment of an **A$440,000** contract with
 - https://www.theregister.com/2025/10/06/deloitte_ai_report_australia/
 
 **Samsung source-code leak (2023)**
-Samsung engineers pasted confidential source code and internal meeting notes into ChatGPT; Samsung then restricted employee use of generative AI tools on company devices. **Lesson:** confidentiality, the #1 intern risk.
+Samsung engineers pasted confidential source code and internal meeting notes into ChatGPT; Samsung then restricted employee use of generative AI tools on company devices. **Lesson:** confidentiality is the most common way people get into trouble with AI at work.
 
 ---
 
