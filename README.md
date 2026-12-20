@@ -2,6 +2,8 @@
 
 **The AI Workbench: a hands-on workshop on using AI for customer, competitor and sales analysis.**
 
+*First delivered to MBA students at XLRI Jamshedpur.*
+
 For working professionals in marketing, sales, product, finance and strategy. In 60 minutes you use AI tools on four everyday analysis jobs, and check the output before anyone else sees it:
 
 1. **Research a market:** build a competitor landscape and check its sources.
